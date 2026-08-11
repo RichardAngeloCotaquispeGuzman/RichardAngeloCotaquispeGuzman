@@ -1,61 +1,17 @@
 # Hi, I'm Richard 👋
 
-Systems Engineer working in **Data & Analytics**, focused on turning enterprise data into reliable, scalable and reusable data solutions.
+Systems Engineer focused on **Data & Analytics**, building enterprise data solutions that connect business processes, data platforms and analytics.
 
-My experience combines **data engineering, analytics, business intelligence and enterprise systems**, working with business processes and data from SAP environments through modern cloud data platforms.
+### Core stack
 
-## What I work with
+**Snowflake · SQL · Azure · Qlik Sense · SAP ECC**
 
-- **Snowflake** — Data modeling, transformation and analytics
-- **SQL** — Data analysis, business logic and data model development
-- **Azure** — Data Factory, Blob Storage and data integration
-- **Qlik Sense** — Business Intelligence, dashboards and governed self-service analytics
-- **SAP ECC** — Data and business processes across SD, MM and FI
-- **Data Modeling** — Dimensional models, fact tables, dimensions and reusable data products
-
-## Data & Analytics
-
-I work on solutions involving:
-
-- Data Engineering
-- Analytics Engineering
-- Business Intelligence
-- ETL / ELT and data integration
+- Data Engineering & Analytics Engineering
+- Dimensional Data Modeling
+- ETL / ELT and Data Integration
+- Business Intelligence & KPI Standardization
 - Data Quality & Governance
-- KPI definition and standardization
-- Enterprise data modeling
-- SAP data integration
-- Analytics automation
 
-## Enterprise experience
+I work with enterprise data from **SAP SD, MM and FI**, integrating operational processes into analytics and cloud data platforms.
 
-I have experience working with **SAP implementations and enterprise business processes**, connecting operational systems with analytics platforms and translating business requirements into data models and BI solutions.
-
-My work has involved areas such as:
-
-- Sales & Commercial Analytics
-- Supply & Materials Planning
-- Finance & Accounts Receivable
-- Logistics & Transportation
-- Procurement
-- Data integration between enterprise and cloud platforms
-
-## Programming & Development
-
-- **SQL** — primary language for data work
-- **Python** — data analysis and automation
-- **C#** — software development experience
-
-## Currently exploring
-
-- Advanced Data Engineering
-- Machine Learning
-- AI applied to Analytics
-- Data & AI architectures
-- Automation of analytics workflows
-
----
-
-### Focus
-
-> Building data solutions that connect technology, business processes and analytics.
+**Also:** Python for data and automation · C# development background
